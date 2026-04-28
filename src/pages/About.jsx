@@ -19,6 +19,7 @@ function About() {
         <li>Creative projects and crafting</li>
         <li>Traveling and exploring new places</li>
         <li>Digital media and content creation</li>
+        <li>Cats</li>
       </ul>
     </div>
   );
